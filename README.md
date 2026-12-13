@@ -1,10 +1,8 @@
 # radiancejs
 Functional Programming in Javascript
 
-[![dependencies](https://david-dm.org/felichio/radiancejs.svg)](https://david-dm.org/felichio/radiancejs)
 [![npm version](https://badge.fury.io/js/radiancejs.svg)](https://badge.fury.io/js/radiancejs)
 
-**_This library was built for educational purposes._**
 
 Briefly, it does 4 things:
 1. It contains a bunch of helper higher-order functions (eg. compose, pipe, curry) with more than one implementation (Of course, one is exported by default, but you can study the source code to view the others).
@@ -494,8 +492,3 @@ stream(1, 2, 3, 4).getLazyPairContext();
 //-> pair(1, pair(2, pair(3, null)))
 
 ```
-
-
-Final Notes
-------------
-As i mentioned this library was built for educational purposes. I recommend studying the source code and playing with it if your are familiar with the language and want to gain a small taste on the functional approach of it.
